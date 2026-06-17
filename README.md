@@ -12,22 +12,22 @@ This repository contains a dummy User Service application used to test a GitHub 
 
 ## Tech Stack
 - Frontend
-	- React
+	- React 18.3.1
 - Backend
-	- Node.js
-	- Express.js
-	- Python
-	- FastAPI
+	- Node.js 22.3.0
+	- Express.js 4.19.2
+	- Python 3.12.4
+	- FastAPI 0.112.0
 - Database
-	- MongoDB (current service implementation)
-	- PostgreSQL
+	- MongoDB 7.0 current service implementation
+	- PostgreSQL 16.3
 - DevOps
-	- Docker
-	- AWS
-	- GitHub Actions
+	- Docker 27.0.3
+	- AWS 2026.06
+	- GitHub Actions v4
 - Testing
-	- Jest
-	- Pytest
+	- Jest 29.7.0
+	- Pytest 8.3.2
 
 ## Project Structure
 ```text
